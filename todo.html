@@ -1,0 +1,72 @@
+<!-- =========================================
+FILE: todo.html
+========================================= -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>To-Do List App</title>
+
+    <link rel="stylesheet" href="todo.css" />
+
+</head>
+
+<body>
+
+    <main class="todo-container">
+
+        <h1>To-Do List Application</h1>
+
+        <!-- TASK INPUT -->
+        <section class="todo-input-section">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a new task"
+                aria-label="Task Input"
+            />
+
+            <button id="addTaskBtn">
+                Add Task
+            </button>
+
+        </section>
+
+        <!-- FILTER BUTTONS -->
+        <section class="filter-section">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="active">
+                Active
+            </button>
+
+            <button class="filter-btn" data-filter="completed">
+                Completed
+            </button>
+
+        </section>
+
+        <!-- TASK LIST -->
+        <section>
+
+            <ul id="taskList"></ul>
+
+        </section>
+
+    </main>
+
+    <script src="todo.js"></script>
+
+</body>
+
+</html>
